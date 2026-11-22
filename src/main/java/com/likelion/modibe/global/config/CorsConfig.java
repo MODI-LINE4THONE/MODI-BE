@@ -19,7 +19,8 @@ public class CorsConfig {
         config.setAllowedOrigins(List.of(
                 "http://localhost:5173",
                 "http://localhost:5174",
-                "https://modi-web-roan.vercel.app"
+                "https://modi-web-roan.vercel.app",
+                 "https://modi-kiosk-fe.vercel.app"
         ));
 
         // 허용할 HTTP 메서드

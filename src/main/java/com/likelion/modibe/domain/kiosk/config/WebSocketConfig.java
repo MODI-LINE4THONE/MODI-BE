@@ -30,7 +30,8 @@ public class WebSocketConfig implements WebSocketMessageBrokerConfigurer {
                         "http://localhost:5173",
                         "http://localhost:5174",
                         "https://modi-web.vercel.app",
-                        "https://modi-web-roan.vercel.app"
+                        "https://modi-web-roan.vercel.app",
+                        "https://modi-kiosk-fe.vercel.app"
                 );
     }
 }
